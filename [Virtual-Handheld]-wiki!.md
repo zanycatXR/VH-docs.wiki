@@ -4,6 +4,12 @@ Welcome to the [Virtual Handheld] wiki!
 
 Virtual Handheld (or [VH]) is a SteamVR overlay app that helps you play non-VR games in VR!
 
+# How do I get it?
+
+VH is available on itch.io and Steam!
+- [Get VH on itch.io!](https://zanycatxr.itch.io/vh)
+- [Get VH on Steam!](https://store.steampowered.com/app/2622140/Virtual_Handheld_VR_Gaming_Overlay/)
+
 # How do I use it?
 
 By default, you can tap your VR controllers twice to toggle the handheld overlay!
