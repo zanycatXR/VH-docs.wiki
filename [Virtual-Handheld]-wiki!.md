@@ -12,11 +12,19 @@ VH is available on itch.io and Steam!
 
 # How do I use it?
 
-By default, you can tap your VR controllers twice to toggle the handheld overlay!
+You can launch VH through your Steam library under the "Software" category, or by running the application (`.exe`) file in the install location!
 
-To access your VH settings:
+NOTE: It is recommended to first install the ViGEm Bus Driver for gamepad simulation. You can launch the installer via the Steam launch option on Steam or by running the installer from the install location. You can also download it [here](https://github.com/nefarius/ViGEmBus/releases/tag/v1.22.0).
+
+If you want VH to start up automatically when you start SteamVR, go to `SteamVR Settings > Startup/Shutdown > Choose Startup Overlay Apps` and toggle on Virtual Handheld!
+
+Before playing games, you want to configure your VH settings:
 - To change VH settings in VR, press the "system" button on your VR controller to bring up the SteamVR dashboard, then click the [VH] icon to bring up the VH settings
 - To change VH settings on your desktop, double click the taskbar tray icon with the [VH] logo. (You may need to show hidden icons by pressing the ^ arrow by the sound and network icons next to your system clock)
+
+Resolve all the issues on the Welcome screen first, then set your input bindings in the "Bindings" tab.
+
+By default, you can double tap your VR controllers together to toggle the handheld overlay!
 
 # How does it work?
 
