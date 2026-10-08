@@ -1,8 +1,8 @@
 Welcome to the [Virtual Handheld] wiki!
 
-# What is VH?
+# What is [VH]?
 
-Virtual Handheld (or [VH]) is a SteamVR overlay app that helps you play non-VR games in VR!
+Virtual Handheld (or VH) is a SteamVR overlay app that helps you play non-VR games in VR!
 
 # How do I get it?
 
