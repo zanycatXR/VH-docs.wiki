@@ -2,7 +2,7 @@ Welcome to the [Virtual Handheld] wiki!
 
 # What is [VH]?
 
-Virtual Handheld (or VH) is a SteamVR overlay app that helps you play non-VR games in VR!
+Virtual Handheld (or VH) is a [SteamVR](https://store.steampowered.com/app/250820/SteamVR/) overlay app that helps you play non-VR games in VR!
 
 # How do I get it?
 
@@ -14,7 +14,7 @@ VH is available on itch.io and Steam!
 
 You can launch VH through your Steam library under the "Software" category, or by running the application (`.exe`) file in the install location! (VH can be launched before or after other VR apps, but preferably while SteamVR is already running!)
 
-NOTE: It is recommended to first install the ViGEm Bus Driver for gamepad simulation. You can launch the installer via the Steam launch option on Steam or by running the installer from the install location. You can also download it [here](https://github.com/nefarius/ViGEmBus/releases/tag/v1.22.0).
+NOTE: It is recommended to first install the [ViGEm Bus Driver](https://github.com/nefarius/ViGEmBus) for gamepad simulation. You can launch the installer via the launch option on Steam or by running the installer from the install location. You can also download it [here](https://github.com/nefarius/ViGEmBus/releases/tag/v1.22.0).
 
 If you want VH to start up automatically when you start SteamVR, go to `SteamVR Settings > Startup/Shutdown > Choose Startup Overlay Apps` and toggle on Virtual Handheld!
 
@@ -78,7 +78,7 @@ Side-by-Side 3D content can be be displayed on the handheld screens. Note that V
 
 ## OSC
 
-OpenSoundControl (or OSC) is an open communication standard that is supported by some apps (especially social VR apps) that allow different programs to communicate with each other!
+[OpenSoundControl](https://opensoundcontrol.stanford.edu/) (or OSC) is an open communication standard that is supported by some apps (especially social VR apps) that allow different programs to communicate with each other!
 
 VH's OSC features include **avatar parameters** which allow you to animate a compatible prop on your avatar, and **chatbox messages** which tell other users that you are playing a game on VH!
 
