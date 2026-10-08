@@ -44,6 +44,14 @@ Note: Physical gamepad support is limited to the visual handheld overlay. Virtua
 
 ## Display
 
+VH creates overlays that are rendered and composited on top of other VR apps. These overlays are local to your machine, so other users can't see them!
+
+Games running on your desktop can be captured can displayed to the handheld overlays. By default it captures your main display, but you can capture a different display or a specific window. Screens settings can be configured in `VH Settings > Screens`!
+
+You can capture up to two displays or windows at once by enabling the Top Screen. (If you need to capture more than two things at once, there are plenty of other VR desktop overlay apps available!)
+
+Side-by-Side 3D content can be be displayed on the handheld screens. Note that VH itself does not inject stereoscopic 3D compatibility into games, so your game has to support it and have it enabled to use this feature!
+
 ## OSC
 
 (wip)
