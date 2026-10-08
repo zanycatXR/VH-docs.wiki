@@ -17,6 +17,10 @@ VH can convert VR controller input into input that non-VR games can understand:
 
 VH input bindings or "virtual inputs" can be used together to play virtually any game. However, some games (such as those with anti-cheat, require administrator privileges, or use incompatible input types) may not be compatible.
 
+VH can also block VR controller input from reaching other VR apps. This prevents your avatar from moving, jumping, grabbing or interacting while you have the handheld toggled on.
+
+NOTE: On first startup, check the Welcome screen in the VH settings to make sure all the input issues are cleared!
+
 ## Display
 
 ## OSC
