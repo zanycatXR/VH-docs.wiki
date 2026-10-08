@@ -4,6 +4,14 @@ Welcome to the [Virtual Handheld] wiki!
 
 Virtual Handheld (or [VH]) is a SteamVR overlay app that helps you play non-VR games in VR!
 
+# How do I use it?
+
+By default, you can tap your VR controllers twice to toggle the handheld overlay!
+
+To access your VH settings:
+- To change VH settings in VR, press the "system" button on your VR controller to bring up the SteamVR dashboard, then click the [VH] icon to bring up the VH settings
+- To change VH settings on your desktop, double click the taskbar tray icon with the [VH] logo. (You may need to show hidden icons by pressing the ^ arrow by the sound and network icons next to your system clock)
+
 # How does it work?
 
 The core functionality of VH can be broken up into parts:
