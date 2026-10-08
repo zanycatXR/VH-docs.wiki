@@ -35,6 +35,7 @@ If you haven't connected a virtual gamepad yet (see Bindings menu) then you can 
 - Xbox Controllers (via XInput)
 - PlayStation Controllers (DualShock)
 - Nintendo Switch Pro Controllers*
+
 *Anything that identifies as a Switch Pro Controller internally should work. Joy-Cons are not supported.
 
 Note: Physical gamepad support is limited to the visual handheld overlay. Virtual inputs are not available in this mode. Settings are not gamepad accessible.
