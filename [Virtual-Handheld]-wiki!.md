@@ -21,6 +21,10 @@ VH can also block VR controller input from reaching other VR apps. This prevents
 
 NOTE: On first startup, check the Welcome screen in the VH settings to make sure all the input issues are cleared!
 
+To edit VH input:
+- For bindings, click the "Bindings" tab in the VH settings and follow the on-screen instructions!
+- For more advanced input settings, see `VH Settings > General > Input/Output`
+
 ## Display
 
 ## OSC
