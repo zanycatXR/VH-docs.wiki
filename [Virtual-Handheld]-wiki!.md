@@ -10,6 +10,13 @@ The core functionality of VH can be broken up into parts:
 
 ## Input
 
+VH can convert VR controller input into input that non-VR games can understand:
+- keyboard
+- mouse
+- gamepad (Xbox 360 or PS4)
+
+VH input bindings or "virtual inputs" can be used together to play virtually any game. However, some games (such as those with anti-cheat, require administrator privileges, or use incompatible input types) may not be compatible.
+
 ## Display
 
 ## OSC
