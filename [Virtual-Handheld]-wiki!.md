@@ -22,9 +22,9 @@ Before playing games, you want to configure your VH settings:
 - To change VH settings in VR, press the "system" button on your VR controller to bring up the SteamVR dashboard, then click the [VH] icon to bring up the VH settings
 - To change VH settings on your desktop, double click the taskbar tray icon with the [VH] logo. (You may need to show hidden icons by pressing the ^ arrow by the sound and network icons next to your system clock)
 
-Resolve all the issues on the Welcome screen first, then set your input bindings in the "Bindings" tab.
+Resolve all the issues on the Welcome screen first, then set your [input bindings](#virtual-input) in the "Bindings" tab.
 
-By default, you can double tap your VR controllers together to toggle the handheld overlay!
+By default, you can double tap your VR controllers together to toggle the [handheld overlay](#display)!
 
 # How does it work?
 
