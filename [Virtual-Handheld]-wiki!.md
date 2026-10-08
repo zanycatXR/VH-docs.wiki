@@ -38,6 +38,8 @@ If you haven't connected a virtual gamepad yet (see Bindings menu) then you can 
 
 *Anything that identifies as a Switch Pro Controller internally should work. Joy-Cons are not supported.
 
+You can toggle the handheld overlay by pressing (Select) + (Start) or equivalents for your gamepad!
+
 Note: Physical gamepad support is limited to the visual handheld overlay. Virtual inputs are not available in this mode. Settings are not gamepad accessible.
 
 ## Display
