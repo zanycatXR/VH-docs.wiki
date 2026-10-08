@@ -58,4 +58,6 @@ OpenSoundControl (or OSC) is an open communication standard that is supported by
 
 VH's OSC features include **avatar parameters** which allow you to animate a compatible prop on your avatar, and **chatbox messages** which tell other users that you are playing a game on VH!
 
+For more detailed documentation on VH's OSC capabilities, see the [OSC Reference Guide](https://github.com/zanycatXR/VH-docs/wiki/OSC-Reference-Guide)!
+
 (wip)
