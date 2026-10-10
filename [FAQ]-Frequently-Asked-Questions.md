@@ -15,3 +15,18 @@ Most games should work. However, some games (such as those with anti-cheat, requ
 # What games are recommended?
 
 Generally, games with low performance cost such as retro, 2D and low-poly games work best! Games with intense graphics and competitive online games, (especially those with anti-cheat software) are not recommended.
+
+# Can others see what I am playing?
+
+Short answer: no. Your overlays are local to your machine. Other users can't see them.
+
+# How do I share my screen to others in VR?
+
+It's complicated. This isn't really a feature of VH, but there are ways to do it.
+
+It requires an external livestream program (such as [OBS](https://obsproject.com/)) and a server to stream to (e.g. an unlisted YouTube stream if you want free, or [VRCDN](https://vrcdn.live/) if you want low-latency). The world also need to have a video player that supports streaming.
+
+# Do I need to put VH on my avatar?
+
+No, but there is an [avatar prop](https://github.com/zanycatXR/VH-docs/wiki/OSC-Reference-Guide#avatar-props) that you can add that is controlled via [OSC](https://github.com/zanycatXR/VH-docs/wiki/OSC-Reference-Guide) and supports video player duplication (if the world supports it)!
+
