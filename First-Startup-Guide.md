@@ -33,10 +33,11 @@ If you want a direct download for the ViGEm Bus driver installer, it can be foun
 
 # 2. Getting in VR
 
+On this step you will start up your VR headset and applications.
+
 ## 2.1 Launch SteamVR
 
-Connect your VR headset to [SteamVR](https://store.steampowered.com/app/250820/SteamVR/) the way you normally would to play VR games.
-The following steps will be performed in VR.
+Connect your VR headset to [SteamVR](https://store.steampowered.com/app/250820/SteamVR/) the way you normally would to play VR games. The remaining steps will be performed in VR.
 
 ## 2.2 Launch Your Background VR Game or App
 
@@ -87,6 +88,8 @@ By default, you can do this by double tapping your VR controllers together (more
 The handheld overlay should be showing your main display.
 
 # 4. Setting Up Your Non-VR Game
+
+On this step you will start the non-VR game you want to play on VH, then configure it's settings.
 
 ## 4.1 Launch the Non-VR Game You Want To Play
 
