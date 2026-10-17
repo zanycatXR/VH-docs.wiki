@@ -1,3 +1,5 @@
+<img width="800" height="168" alt="VH logo crop" src="https://github.com/user-attachments/assets/dcd60735-13ec-4957-b727-021e7afdaa90" />
+
 Welcome to the [Virtual Handheld] wiki!
 
 # What is [VH]?
@@ -21,6 +23,8 @@ The core functionality of VH can be broken up into parts:
 ## Input
 
 ### Virtual Input
+
+<img width="800" height="450" alt="image" src="https://github.com/user-attachments/assets/c1c64d73-0818-43f2-bfa2-fcdbbaac42f4" />
 
 VH can convert VR controller input into input that non-VR games can understand:
 - keyboard
