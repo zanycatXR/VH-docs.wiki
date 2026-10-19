@@ -4,8 +4,6 @@ Here are some commonly asked questions regarding Virtual Handheld:
 
 Virtual Handheld (or VH) is a [SteamVR](https://store.steampowered.com/app/250820/SteamVR/) overlay app that helps you play non-VR games in VR!
 
-# What does it do?
-
 VH can convert VR controller input into input that non-VR games can understand, including keyboard, mouse, and gamepad simulation. It also creates a virtual screen that duplicates your desktop and overlays it on top of other VR apps, allowing you to play virtually any game, virtually anywhere in VR!
 
 # Can I play X game with this?
