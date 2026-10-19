@@ -14,7 +14,13 @@ Most games should work. However, some games (such as those with anti-cheat, requ
 
 # What games are recommended?
 
-Generally, games with low performance cost such as retro, 2D and low-poly games work best! Games with intense graphics and competitive online games, (especially those with anti-cheat software) are not recommended.
+Generally, games with low performance cost such as retro, 2D and low-poly games work best! Games with intense graphics and competitive online games are not recommended.
+
+> [!IMPORTANT]
+> Do not use VH with games that have anti-cheat, as the virtual inputs may be misinterpreted as being from cheat software.
+
+> [!NOTE]
+> Games that use anti-tamper DRM (such as Denuvo) are known to run poorly.
 
 # Can others see what I am playing?
 
