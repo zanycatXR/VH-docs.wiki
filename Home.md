@@ -35,7 +35,8 @@ VH input bindings or "virtual inputs" can be used together to play virtually any
 
 VH can also block VR controller input from reaching other VR apps. This prevents your avatar from moving, jumping, grabbing or interacting while you have the handheld toggled on.
 
-NOTE: On first startup, check the Welcome screen in the VH settings to make sure all the input issues are cleared!
+> [!NOTE]
+> On first startup, check the Welcome screen in the VH settings to make sure all the input issues are cleared!
 
 To edit VH input:
 - For bindings, click the "Bindings" tab in the VH settings and follow the on-screen instructions!
@@ -54,7 +55,8 @@ If you haven't connected a virtual gamepad yet (see Bindings menu) then you can 
 
 You can toggle the handheld overlay by pressing (Select) + (Start) or equivalents for your gamepad!
 
-Note: Physical gamepad support is limited to the visual handheld overlay. Virtual inputs are not available in this mode. Settings are not gamepad accessible.
+> [!NOTE]
+> Physical gamepad support is limited to the visual handheld overlay. Virtual inputs are not available in this mode. Settings are not gamepad accessible.
 
 ## Display
 
