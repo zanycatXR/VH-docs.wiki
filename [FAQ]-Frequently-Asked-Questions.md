@@ -32,6 +32,9 @@ It's complicated. This isn't really a feature of VH, but there are ways to do it
 
 It requires an external livestream program (such as [OBS](https://obsproject.com/)) and a server to stream to (e.g. an unlisted YouTube stream if you want free, or [VRCDN](https://vrcdn.live/) if you want low-latency). The world also need to have a video player that supports streaming.
 
+> [!IMPORTANT]
+> You must follow the Terms of Service (ToS) and guidelines of both the VR application and whatever livestreaming service you use!
+
 # Do I need to put VH on my avatar?
 
 No, but there is an [avatar prop](https://github.com/zanycatXR/VH-docs/wiki/OSC-Reference-Guide#avatar-props) that you can add that is controlled via [OSC](https://github.com/zanycatXR/VH-docs/wiki/OSC-Reference-Guide) and supports video player duplication (if the world supports it)!
