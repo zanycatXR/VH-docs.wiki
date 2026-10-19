@@ -20,6 +20,13 @@ Generally, games with low performance cost such as retro, 2D and low-poly games 
 > [!NOTE]
 > Games that use anti-tamper DRM (such as Denuvo) are known to run poorly.
 
+# Does this work with emulators?
+
+Yes, as long as your emulator's controller inputs are properly configured to match the bindings you have set in the Virtual Handheld Settings.
+
+> [!NOTE]
+> You may need to change your emulator's settings for performance. Some emulators or games may not be optimized enough to run well with VR.
+
 # Can others see what I am playing?
 
 Short answer: no. Your overlays are local to your machine. Other users can't see them.
