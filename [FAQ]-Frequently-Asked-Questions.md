@@ -34,6 +34,7 @@ It requires an external livestream program (such as [OBS](https://obsproject.com
 
 > [!IMPORTANT]
 > You must follow the Terms of Service (ToS) and guidelines of both the VR application and whatever livestreaming service you use!
+> The developer of the VH app is not responsible for damages caused by the misuse of third party software or services.
 
 # Do I need to put VH on my avatar?
 
