@@ -8,7 +8,9 @@ VH can convert VR controller input into input that non-VR games can understand, 
 
 # Can I play X game with this?
 
-Virtually any game that you can run on your PC should technically work. However, some games (such as those with anti-cheat, require administrator privileges, or use incompatible input types) may not be compatible.
+Virtually any game that you can run on your PC should technically work.
+However, some games (such as those with anti-cheat, require administrator privileges, or use incompatible input types) may not be compatible.
+Note that some games may not be playable for performance reasons.
 
 # What games are recommended?
 
