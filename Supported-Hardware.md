@@ -68,7 +68,7 @@ Below are the supported VR controller types and inputs (roughly in order of phys
 
 # Gamepads
 
-Virtual Handheld supports a **Physical Gamepad** mode that allows you to use real gamepad instead of a virtual one to play non-VR games.
+Virtual Handheld supports a **Physical Input** mode that allows you to use a real gamepad instead of a virtual one to play non-VR games.
 
 If you haven't connected a virtual gamepad yet (see Bindings menu) then you can enable Physical Input mode by pressing any button on a supported gamepad.
 
