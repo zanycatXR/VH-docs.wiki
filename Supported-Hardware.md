@@ -62,7 +62,14 @@ Below are the supported VR controller types and inputs (roughly in order of phys
 
 Virtual Handheld supports a **Physical Gamepad** mode that allows you to use real gamepad instead of a virtual one to play non-VR games.
 
-**Supported Physical Gamepads:**
+If you haven't connected a virtual gamepad yet (see Bindings menu) then you can enable Physical Input mode by pressing any button on a supported gamepad.
+
+You can toggle the handheld overlay by pressing (Select) + (Start) or equivalents for your gamepad.
+
+> [!NOTE]
+> Physical gamepad support is limited to the visual handheld overlay. Virtual inputs are not available in this mode. Settings are not gamepad accessible.
+
+### Supported Physical Gamepads
 * Xbox Controllers (via XInput)
 
 * PlayStation Controllers (DualShock)
@@ -70,5 +77,3 @@ Virtual Handheld supports a **Physical Gamepad** mode that allows you to use rea
 * Nintendo Switch Pro Controllers*
 
     *Anything that identifies as a Switch Pro Controller internally should work. Joy-Cons are not supported.
-
-Note: Physical gamepad support is limited to the visual handheld overlay. Virtual inputs are not available in this mode. Settings are not gamepad accessible.
