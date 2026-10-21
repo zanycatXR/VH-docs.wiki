@@ -44,19 +44,9 @@ To edit VH input:
 
 ### Physical Input
 
-VH also supports a "physical input" mode. This allow you to use a real gamepad instead of a simulated one to play games on VH!
+VH also supports a "physical input" mode. This allows you to use a real gamepad instead of a simulated one to play games on VH!
 
-If you haven't connected a virtual gamepad yet (see Bindings menu) then you can enable Physical Input mode by pressing any button on a supported gamepad:
-- Xbox Controllers (via XInput)
-- PlayStation Controllers (DualShock)
-- Nintendo Switch Pro Controllers*
-
-*Anything that identifies as a Switch Pro Controller internally should work. Joy-Cons are not supported.
-
-You can toggle the handheld overlay by pressing (Select) + (Start) or equivalents for your gamepad!
-
-> [!NOTE]
-> Physical gamepad support is limited to the visual handheld overlay. Virtual inputs are not available in this mode. Settings are not gamepad accessible.
+To see which physical gamepads are compatible, please see [this page](https://github.com/zanycatXR/VH-docs/wiki/Supported-Hardware#gamepads).
 
 ## Display
 
