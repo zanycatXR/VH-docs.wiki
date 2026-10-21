@@ -44,7 +44,7 @@ To edit VH input:
 
 ### Physical Input
 
-VH also supports a "physical input" mode. This allows you to use a real gamepad instead of a simulated one to play games on VH!
+Virtual Handheld supports a **Physical Input** mode that allows you to use a real gamepad instead of a virtual one to play non-VR games.
 
 To see which physical gamepads are compatible, please see [this page](https://github.com/zanycatXR/VH-docs/wiki/Supported-Hardware#gamepads).
 
