@@ -57,3 +57,18 @@ Below are the supported VR controller types and inputs (roughly in order of phys
 †This input is not available on Quest 1/Rift S controllers
 
 `[Reserved]` inputs are saved for VR system functions, such as toggling the dashboard menus.
+
+# Gamepads
+
+Virtual Handheld supports a **Physical Gamepad** mode that allows you to use real gamepad instead of a virtual one to play non-VR games.
+
+**Supported Physical Gamepads:**
+* Xbox Controllers (via XInput)
+
+* PlayStation Controllers (DualShock)
+
+* Nintendo Switch Pro Controllers*
+
+    *Anything that identifies as a Switch Pro Controller internally should work. Joy-Cons are not supported.
+
+Note: Physical gamepad support is limited to the visual handheld overlay. Virtual inputs are not available in this mode. Settings are not gamepad accessible.
