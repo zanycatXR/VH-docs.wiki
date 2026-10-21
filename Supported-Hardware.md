@@ -1,5 +1,32 @@
 This page details what PC/VR hardware that Virtual Handheld is compatible with.
 
+# System Requirements
+
+These are the minimum system requirements needed to have a good experience playing games on Virtual Handheld.
+
+These requirements can also be found on Virtual Handheld's [itch.io](https://zanycatxr.itch.io/vh) and [Steam](https://store.steampowered.com/app/2622140/Virtual_Handheld_Play_NonVR_Games_in_VR/) store pages.
+
+> [!NOTE]
+> While the VH app may run on a machine with lower specs than these, the experience may be very poor.
+> 
+> Running VH a lower-spec machine is not recommended or supported.
+
+<strong>Minimum:</strong>
+<ul><li>Requires a 64-bit processor and operating system
+</li><li><strong>OS:</strong> Windows 10
+</li><li><strong>Processor:</strong> AMD Ryzen 5 CPU or better, or equivalent
+</li><li><strong>Memory:</strong> 24 GB RAM
+</li><li><strong>Graphics:</strong> 8 GB VRAM
+</li><li><strong>DirectX:</strong> Version 11
+</li><li><strong>Storage:</strong> 1 GB available space
+</li><li><strong>VR Support:</strong> SteamVR, HTC Vive (wands) / Meta (Oculus) Touch / Valve Index / Windows Mixed Reality / HP (Reverb G2) Motion controllers
+</li><li><strong>Additional Notes:</strong> UNSUPPORTED: Linux (any distro), Android (standalone), OpenXR, Vive Cosmos controllers, Vive Hub on Android-based HTC Vive headsets, Steam Frame (standalone or streaming)</li></ul>							</ul>
+<strong>Recommended:</strong>
+<ul><li>Requires a 64-bit processor and operating system
+</li><li><strong>Memory:</strong> 32 GB RAM
+</li><li><strong>Graphics:</strong> 12 GB VRAM</li></ul> </ul>
+<p></p>
+
 # VR Hardware
 
 ## Input Layout
