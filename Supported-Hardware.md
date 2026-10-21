@@ -2,7 +2,7 @@ This page details what PC/VR hardware that Virtual Handheld is compatible with.
 
 # System Requirements
 
-These are the minimum system requirements needed to have a good experience playing games on Virtual Handheld.
+These are the minimum and recommended PC system requirements needed to have a good experience playing games on Virtual Handheld.
 
 These requirements can also be found on Virtual Handheld's [itch.io](https://zanycatxr.itch.io/vh) and [Steam](https://store.steampowered.com/app/2622140/Virtual_Handheld_Play_NonVR_Games_in_VR/) store pages.
 
