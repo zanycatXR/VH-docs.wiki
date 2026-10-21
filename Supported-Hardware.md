@@ -29,6 +29,8 @@ These requirements can also be found on Virtual Handheld's [itch.io](https://zan
 
 # VR Hardware
 
+A SteamVR compatible VR headset and controllers are required. Standalone VR headsets require a PCVR connection.
+
 ## Input Layout
 
 Below are the supported VR controller types and inputs (roughly in order of physical layout):
@@ -57,6 +59,12 @@ Below are the supported VR controller types and inputs (roughly in order of phys
 †This input is not available on Quest 1/Rift S controllers
 
 `[Reserved]` inputs are saved for VR system functions, such as toggling the dashboard menus.
+
+> [!IMPORTANT]
+> Controllers for HTC VIVE Cosmos and android-based VIVE headsets (XR Elite, Focus Vision) connected via VIVE Hub are currently unsupported due to software limitations.
+
+> [!NOTE]
+> Other VR controller types, such as PSVR2 Sense Controllers may work via remapping.
 
 # Gamepads
 
