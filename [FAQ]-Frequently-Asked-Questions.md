@@ -47,6 +47,13 @@ It requires an external livestream program (such as [OBS](https://obsproject.com
 
 No, but there is an [avatar prop](https://github.com/zanycatXR/VH-docs/wiki/OSC-Reference-Guide#avatar-props) that you can add that is controlled via [OSC](https://github.com/zanycatXR/VH-docs/wiki/OSC-Reference-Guide) and supports video player duplication (if the world supports it)!
 
+# What is the ViGEm Bus Driver?
+
+The [ViGEm Bus Driver](https://github.com/nefarius/ViGEmBus) is required for emulating virtual gamepads in Windows.
+Without it, VH can simulate only keyboard and mouse input.
+
+It is highly recommended to run this installer first before you run VH. Please see the [First Startup Guide](https://github.com/zanycatXR/VH-docs/wiki/First-Startup-Guide) for detailed instructions on how to set up Virtual Handheld for the first time.
+
 # How do I fix this issue?
 
 Please see the [Steam Community Hub Discussions](https://steamcommunity.com/app/2622140/discussions/) forum or [Discord server](https://discord.gg/NuPk9m9XeC) to see if your issue has already been posted. If you don't see your issue, make a new post explaining the problem with as much relevant information as possible.
