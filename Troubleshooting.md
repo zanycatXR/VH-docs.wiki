@@ -39,3 +39,7 @@ There are many reasons why this could be happening:
 - _**Your game might not be compatible with virtual or simulated inputs.**_
 
   Game with anti-cheat or anti-tamper DRM are not recommended for VH.
+
+# I’m Still Having Issues!
+
+Please see the [Steam Community Hub Discussions](https://steamcommunity.com/app/2622140/discussions/) forum or [Discord server](https://discord.gg/NuPk9m9XeC) to see if your issue has already been posted. If you don't see your issue, make a new post explaining the problem with as much relevant information as possible.
