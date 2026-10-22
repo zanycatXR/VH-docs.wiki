@@ -1,4 +1,4 @@
-<img width="800" alt="VH_Wiki_Logo" src="https://github.com/user-attachments/assets/16068c1a-b290-408b-8c8e-f4b3b21a3aa2" />
+<img width="800" alt="VH_Wiki_Logo" src="https://github.com/user-attachments/assets/4723fc97-e188-46dd-951d-be494613ba60" />
 
 Welcome to the [Virtual Handheld] wiki!
 
