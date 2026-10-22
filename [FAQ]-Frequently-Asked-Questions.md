@@ -56,4 +56,4 @@ It is highly recommended to run this installer first before you run VH. Please s
 
 # How do I fix this issue?
 
-Please see the [Steam Community Hub Discussions](https://steamcommunity.com/app/2622140/discussions/) forum or [Discord server](https://discord.gg/NuPk9m9XeC) to see if your issue has already been posted. If you don't see your issue, make a new post explaining the problem with as much relevant information as possible.
+Please see the [Troubleshooting](https://github.com/zanycatXR/VH-docs/wiki/Troubleshooting) page for diagnosing common issues when using VH.
