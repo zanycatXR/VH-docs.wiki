@@ -2,7 +2,7 @@ Virtual Handheld has a handful of mascot characters used for promotional materia
 
 - [DJ Frogg](#dj-frogg)
 - [DJ Froglin](#dj-froglin)
-- Handy Helda
+- [Handy Helda](#handy-helda)
 
 # DJ Frogg
 
@@ -24,3 +24,11 @@ Her model uses the [Froglin](https://ikaros.booth.pm/items/5360731) avatar base,
 
 [<img width="512" height="384" alt="VH-DJ-Froglin" src="https://api.vrchat.cloud/api/1/image/file_54061c65-023d-4f31-a63f-12f3c3f33829/3/512" />](https://vrchat.com/home/avatar/avtr_0a8d33da-b379-427e-a6c1-443c0e4da503)
 
+# Handy Helda
+
+A not yet implemented tutorial character, Handy Helda made her first appearance as a cameo in the Virtual Market 2025 Winter _Kowloon Empire - Void Alley (Chaos)_ Froglin x Virtual Handheld exhibition. She can be seen in the logo for the [Virtual Handheld wiki](https://github.com/zanycatXR/VH-docs/wiki)!
+
+The pixel handheld and logo design she's based on was made with help from [Nestorboy](https://github.com/Nestorboy).
+
+
+<img width="420" height="280" alt="VH_Handheld_eyes-export" src="https://github.com/user-attachments/assets/1a20017d-03fd-4dde-96b3-953426ba401b" />
