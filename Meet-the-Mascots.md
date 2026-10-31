@@ -15,7 +15,7 @@ The 3D model used for the commercial was originally created by [Polygonal Mind](
 
 Artist [Neogalaxz](https://neogalaxz.carrd.co/) would be commissioned to create promotional artwork for Virtual Handheld, upgrading DJ Frogg's look to sport orange hair, a black jacket, a skull T-shirt and a pair of sunglasses. His appearance was partially inspired by 90's platforming mascot [Gex](https://en.wikipedia.org/wiki/Gex_(series)) the Gecko.
 
-<img width="800" alt="SPOILER_VH_Mascot_WM" src="https://github.com/user-attachments/assets/443e72cc-ec9c-4d6e-9a9a-2a0884dbd538" />
+<img height="400" alt="SPOILER_VH_Mascot_WM" src="https://github.com/user-attachments/assets/443e72cc-ec9c-4d6e-9a9a-2a0884dbd538" />
 
 # DJ Froglin
 
