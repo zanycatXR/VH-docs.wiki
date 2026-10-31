@@ -3,6 +3,7 @@ Virtual Handheld has a handful of mascot characters used for promotional materia
 - [DJ Frogg](#dj-frogg)
 - [DJ Froglin](#dj-froglin)
 - [Handy Helda](#handy-helda)
+- [Zany](#zany)
 
 # DJ Frogg
 
@@ -32,3 +33,11 @@ The pixel handheld and logo design she's based on was made with help from [Nesto
 
 
 <img width="420" height="280" alt="VH_Handheld_eyes-export" src="https://github.com/user-attachments/assets/1a20017d-03fd-4dde-96b3-953426ba401b" />
+
+# Zany
+
+While not technically a VH mascot, the developer's own fursona has been used for VH promotional posters seen in some VRChat worlds.
+
+<img height="400" alt="ZanyCat_Commission_WM_2" src="https://github.com/user-attachments/assets/efd37c00-8f02-4de6-a26b-23c981595e87" />
+
+Original character created by ZanyCat. Artwork by Neogalaxz.
