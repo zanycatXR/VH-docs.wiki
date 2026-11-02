@@ -60,11 +60,24 @@ Below are the supported VR controller types and inputs (roughly in order of phys
 
 `[Reserved]` inputs are saved for VR system functions, such as toggling the dashboard menus.
 
-> [!IMPORTANT]
-> Controllers for HTC VIVE Cosmos and android-based VIVE headsets (XR Elite, Focus Vision) connected via VIVE Hub are currently unsupported due to software limitations.
-
 > [!NOTE]
 > Other VR controller types, such as PSVR2 Sense Controllers may work via remapping.
+
+## Not Supported
+
+Some hardware or software configurations can be incompatible with Virtual Handheld for various reasons.
+
+### Steam Frame
+
+Due to substantial difference in the hardware and software, as well as lack of hardware availability for testing and debugging, Valve's Steam Frame is officially not supported for either standalone or streaming.
+
+### VIVE Hub
+
+Controllers for HTC VIVE Cosmos and android-based VIVE headsets (XR Elite, Focus Vision) connected via VIVE Hub are currently unsupported due to limitations in the driver software causing controller binding issues.
+
+### Linux
+
+Virtual Handheld does not support any version of Linux due to using incompatible Windows-specific APIs for graphics capture and virtual input.
 
 # Gamepads
 
