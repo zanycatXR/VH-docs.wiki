@@ -93,7 +93,11 @@ Due to substantial difference in the hardware and software, as well as lack of h
 
 ### VIVE Hub
 
-Controllers for HTC VIVE Cosmos and android-based VIVE headsets (XR Elite, Focus Vision) connected via VIVE Hub are currently unsupported due to limitations in the driver software causing controller binding issues.
+Android-based VIVE headsets (XR Elite, Focus Vision) connected via VIVE Hub are currently unsupported due to limitations in the driver software causing controller binding issues.
+
+### VIVE Cosmos
+
+Controllers for HTC VIVE Cosmos Hub are currently unsupported due to limitations in the driver software causing controller binding issues.
 
 ### Linux
 
