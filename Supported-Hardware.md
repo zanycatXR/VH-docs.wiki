@@ -60,8 +60,8 @@ Below are the supported VR controller types and inputs (roughly in order of phys
 
 `[Reserved]` inputs are saved for VR system functions, such as toggling the dashboard menus.
 
-> [!NOTE]
-> Other VR controller types, such as PSVR2 Sense Controllers may work via remapping.
+> [!IMPORTANT]
+> Other VR controller types, such as PICO VR or PSVR2 Sense Controllers may work via SteamVR auto-remapping. However, these configurations have not been tested by the developer and are not fully supported. Please see the [Not Supported](#not-supported) section for known incompatible hardware and software configurations.
 
 # Gamepads
 
