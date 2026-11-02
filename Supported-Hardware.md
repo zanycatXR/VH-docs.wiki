@@ -63,22 +63,6 @@ Below are the supported VR controller types and inputs (roughly in order of phys
 > [!NOTE]
 > Other VR controller types, such as PSVR2 Sense Controllers may work via remapping.
 
-## Not Supported
-
-Some hardware or software configurations can be incompatible with Virtual Handheld for various reasons.
-
-### Steam Frame
-
-Due to substantial difference in the hardware and software, as well as lack of hardware availability for testing and debugging, Valve's Steam Frame is officially not supported for either standalone or streaming.
-
-### VIVE Hub
-
-Controllers for HTC VIVE Cosmos and android-based VIVE headsets (XR Elite, Focus Vision) connected via VIVE Hub are currently unsupported due to limitations in the driver software causing controller binding issues.
-
-### Linux
-
-Virtual Handheld does not support any version of Linux due to using incompatible Windows-specific APIs for graphics capture and virtual input.
-
 # Gamepads
 
 Virtual Handheld supports a **Physical Input** mode that allows you to use a real gamepad instead of a virtual one to play non-VR games.
@@ -98,3 +82,19 @@ You can toggle the handheld overlay by pressing (Select) + (Start) or equivalent
 * Nintendo Switch Pro Controllers*
 
     *Anything that identifies as a Switch Pro Controller internally should work. Joy-Cons are not supported.
+
+# Not Supported
+
+Some hardware or software configurations can be incompatible with Virtual Handheld for various reasons.
+
+### Steam Frame
+
+Due to substantial difference in the hardware and software, as well as lack of hardware availability for testing and debugging, Valve's Steam Frame is officially not supported for either standalone or streaming.
+
+### VIVE Hub
+
+Controllers for HTC VIVE Cosmos and android-based VIVE headsets (XR Elite, Focus Vision) connected via VIVE Hub are currently unsupported due to limitations in the driver software causing controller binding issues.
+
+### Linux
+
+Virtual Handheld does not support any version of Linux due to using incompatible Windows-specific APIs for graphics capture and virtual input.
