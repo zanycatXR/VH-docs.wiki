@@ -20,7 +20,7 @@ These requirements can also be found on Virtual Handheld's [itch.io](https://zan
 </li><li><strong>DirectX:</strong> Version 11
 </li><li><strong>Storage:</strong> 1 GB available space
 </li><li><strong>VR Support:</strong> SteamVR, HTC Vive (wands) / Meta (Oculus) Touch / Valve Index / Windows Mixed Reality / HP (Reverb G2) Motion controllers
-</li><li><strong>Additional Notes:</strong> UNSUPPORTED: Linux (any distro), Android (standalone), OpenXR, Vive Cosmos controllers, Vive Hub on Android-based HTC Vive headsets, Steam Frame (standalone or streaming)</li></ul>							</ul>
+</li><li><strong>Additional Notes:</strong> UNSUPPORTED: Linux (any distro), Android (standalone), OpenXR, Steam Frame (standalone or streaming)</li></ul>							</ul>
 <strong>Recommended:</strong>
 <ul><li>Requires a 64-bit processor and operating system
 </li><li><strong>Memory:</strong> 32 GB RAM
@@ -89,17 +89,12 @@ You can toggle the handheld overlay by pressing (Select) + (Start) or equivalent
 
 Some hardware or software configurations can be incompatible with Virtual Handheld for various reasons.
 
+> [!NOTE]
+> Patch vh0.9.4 fixes auto-remapping for controllers that use VIVE Cosmos bindings, including XR Elite and Focus Vision when connected via VIVE Hub
+
 ### Steam Frame
 
 Due to substantial difference in the hardware and software, as well as lack of hardware availability for testing and debugging, Valve's Steam Frame is officially not supported for either standalone or streaming.
-
-### VIVE Hub
-
-Android-based VIVE headsets (XR Elite, Focus Vision) connected via VIVE Hub are currently unsupported due to limitations in the driver software causing controller binding issues.
-
-### VIVE Cosmos
-
-Controllers for HTC VIVE Cosmos Hub are currently unsupported due to limitations in the driver software causing controller binding issues.
 
 ### Linux
 
