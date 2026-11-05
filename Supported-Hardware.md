@@ -90,7 +90,7 @@ You can toggle the handheld overlay by pressing (Select) + (Start) or equivalent
 Some hardware or software configurations can be incompatible with Virtual Handheld for various reasons.
 
 > [!NOTE]
-> Patch vh0.9.4 fixes auto-remapping for controllers that use VIVE Cosmos bindings, including XR Elite and Focus Vision when connected via VIVE Hub
+> Patch [vh0.9.4](https://store.steampowered.com/news/app/2622140/view/668381409493123265) fixes auto-remapping for controllers that use VIVE Cosmos bindings, including XR Elite and Focus Vision when connected via VIVE Hub.
 
 ### Steam Frame
 
