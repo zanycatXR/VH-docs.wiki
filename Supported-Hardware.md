@@ -77,6 +77,9 @@ Below are the supported VR controller types and inputs (roughly in order of phys
 > 
 > Please see the [Not Supported](#not-supported) section for known incompatible hardware and software configurations.
 
+> [!NOTE]
+> Patch [vh0.9.4](https://store.steampowered.com/news/app/2622140/view/668381409493123265) fixes auto-remapping for controllers that use VIVE Cosmos bindings, including XR Elite and Focus Vision when connected via VIVE Hub.
+
 # Gamepads
 
 Virtual Handheld supports a **Physical Input** mode that allows you to use a real gamepad instead of a virtual one to play non-VR games.
@@ -100,9 +103,6 @@ You can toggle the handheld overlay by pressing (Select) + (Start) or equivalent
 # Not Supported
 
 Some hardware or software configurations can be incompatible with Virtual Handheld for various reasons.
-
-> [!NOTE]
-> Patch [vh0.9.4](https://store.steampowered.com/news/app/2622140/view/668381409493123265) fixes auto-remapping for controllers that use VIVE Cosmos bindings, including XR Elite and Focus Vision when connected via VIVE Hub.
 
 ### Steam Frame
 
