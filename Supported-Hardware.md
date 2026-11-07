@@ -31,7 +31,19 @@ These requirements can also be found on Virtual Handheld's [itch.io](https://zan
 
 A SteamVR compatible VR headset and controllers are required. Standalone VR headsets require a PCVR connection.
 
-## Input Layout
+## VR Controllers
+
+The VH input system is designed to get the most out of your VR controllers.
+VH will automatically detect when a new VR controller is connected and switch to using that controller's input layout.
+
+When only one VR controller is connected, one-handed layouts will be used.
+If `VH Settings > Tracking > Track Handheld To` is set to `Auto-Detected` while in one-handed mode, then the handheld overlay will be tracked to that one hand.
+
+When two different VR controller types are assigned to different hands, a "Mixed" layout will be used.
+The `VH Settings > Bindings` menu will show the unique input layout for each hand.
+However, Quick Presets are not available for Mixed layouts, so bindings will need to be set manually.
+
+### Input Layout
 
 Below are the supported VR controller types and inputs (roughly in order of physical layout):
 
