@@ -1,6 +1,8 @@
-Virtual input (also known as simulated input, input simulation or input emulation) is what allows Virtual Handheld (VH) users to use their VR Controllers to play non-VR games. Unlike physical input, which are from the "real hardware" devices themselves, _virtual input_ simulates or emulates the input of another device. This is important for VH, as non-VR games are generally not designed with VR controllers in mind.
+Virtual input (also known as simulated input, input simulation or input emulation) is what allows Virtual Handheld (VH) users to use their VR Controllers to play non-VR games.
 
 <img width="800" height="450" alt="VH Input Simulation infographic" src="https://github.com/user-attachments/assets/c1c64d73-0818-43f2-bfa2-fcdbbaac42f4" />
+
+Unlike physical input, which are from the "real hardware" devices themselves, _virtual input_ simulates or emulates the input of another device. This is important for VH, as non-VR games are generally not designed with VR controllers in mind.
 
 VH supports the following virtual input devices:
 - [Keyboard](#keyboard)
