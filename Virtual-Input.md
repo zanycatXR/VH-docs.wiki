@@ -22,7 +22,7 @@ The following table shows the sets of virtual-key codes supported by the virtual
 | Set             | # of Keys | Section  | Notes                                         |
 |-----------------|-----------|----------|-----------------------------------------------|
 | US QWERTY       | 87        | Standard | See _Expanded Keyboard_ for numpad            |
-| Extra Functions | 12        | Expanded | F13-F24                                       |
+| Extra Functions | 12        | Expanded | F13-F24; Not typically used by games or apps  |
 | Browser         | 7         | Expanded | Used for web browser navigation               |
 | Media           | 7         | Expanded | Volume and media player controls              |
 | Numpad          | 17        | Expanded | Moved to Expanded Keyboard for UI compactness |
