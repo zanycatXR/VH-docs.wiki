@@ -44,5 +44,41 @@ Likewise, the speed of scrolling is based on `Base Scroll Speed` times the modif
 
 Slider values are saved per bindings profile.
 
+# Gamepad
+
+Virtual gamepad emulation requires the [ViGEm Bus driver](https://github.com/nefarius/ViGEmBus) to work. This is due to Windows lacking a native API to simulate such devices. Instructions for installing this driver can be found [here](https://github.com/zanycatXR/VH-docs/wiki/First-Startup-Guide#1-installing-the-vigem-bus-driver).
+
+The virtual input system supports two virtual gamepad types: Xbox 360 Controller and DualShock 4 (also known as PS4 Controller). The layout of these gamepads are similar enough that their input bindings can be used interchangeably based on the physical layout of the device. For example, `Xbox B` will automatically map to `Circle` for the DualShock 4 layout. (The only input the is not interchangeable is the `Touchpad` button, which is only available on the DualShock 4 layout and will simply do nothing when using a virtual Xbox 360 Controller.)
+
+The default virtual gamepad type can be changed in `VH Settings > General > Input/Output`
+
+The following table shows the equivalent button input bindings for each virtual gamepad type.
+
+| Xbox 360      | DualShock 4 |
+|---------------|-------------|
+| Xbox A        | Cross       |
+| Xbox B        | Circle      |
+| Xbox X        | Square      |
+| Xbox Y        | Triangle    |
+| LB            | L1          |
+| RB            | R1          |
+| LT            | L2          |
+| RT            | R2          |
+| Back          | Share       |
+| Start         | Options     |
+| LStick        | LStick      |
+| RStick        | RStick      |
+| North         | North       |
+| South         | South       |
+| West          | West        |
+| East          | East        |
+| Guide         | PS          |
+| Unused (Tpad) | Touchpad    |
+
+In addition to button presses, both analog stick and trigger inputs are supported. Each axis is available as a separate binding, with positive and negative axes being separated. These individual axes are multiplied by the value set by the `Analog Modifier (per axis)` slider before setting the binding (note that gamepad axes can never go above 100% activation). Binding analog inputs to digital buttons will result in a full press times the analog modifier.
+
+### Advanced
+
+The `Simulate Thumbstick Jitter When Centered (prevents desync)` exists to keep gamepad input packets continuously updated even when the thumbsticks are perfectly centered. This is to prevent the input system of some games from experiencing desync when the registered input is a packet behind.
 
 (this page is WIP)
