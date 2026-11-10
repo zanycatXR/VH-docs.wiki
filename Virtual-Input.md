@@ -27,4 +27,22 @@ The following table shows the sets of virtual-key codes supported by the virtual
 | Media           | 7         | Expanded | Volume and media player controls              |
 | Numpad          | 17        | Expanded | Moved to Expanded Keyboard for UI compactness |
 
+# Mouse
+
+Just like with keyboard input, the virtual input system uses Window's native SendInput function to simulate mouse input.
+This includes button clicks, 2D movement and scroll wheel. Both vertical and horizontal scrolling is supported.
+
+| Input             | Description                                                              | # of Inputs | Analog? |
+|-------------------|--------------------------------------------------------------------------|-------------|---------|
+| Click             | 5 unique button clicks are supported: Left, Right, Middle, MB4 and MB5.  | 5           | No      |
+| Move              | Analog mouse movement. All 4 directions can be bound as individual axes. | 4           | Yes     |
+| Continuous Scroll | Repeated scroll wheel inputs to simulate analog input.                   | 4           | Yes     |
+| One Shot Scroll   | Fires a single scroll wheel input at a set number of clicks.             | 4           | No      |
+
+The speed the mouse moves is based on the `Base Mouse Speed` slider times the per axis analog modifier.
+Likewise, the speed of scrolling is based on `Base Scroll Speed` times the modifier.
+
+Slider values are saved per bindings profile.
+
+
 (this page is WIP)
