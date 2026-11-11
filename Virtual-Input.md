@@ -6,8 +6,8 @@ Unlike physical input, which are from the "real hardware" devices themselves, _v
 
 VH supports the following virtual input devices:
 - [Keyboard](#keyboard)
-- Mouse
-- Gamepad (ViGEm Bus driver required)
+- [Mouse](#mouse)
+- [Gamepad](#gamepad) (ViGEm Bus driver required)
   - Xbox 360 Controller
   - DualShock 4 (PS4 Controller)
 
