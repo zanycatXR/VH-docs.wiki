@@ -64,6 +64,7 @@ Gamepad type can be set per bindings profile, or left as default.
 The default virtual gamepad type can be changed in `VH Settings > General > Input/Output`.
 
 The following table shows the equivalent button input bindings for each virtual gamepad type.
+(Note that D-Pad directions are displayed as cardinal directions to avoid confusion with arrow keys.)
 
 | Xbox 360      | DualShock 4 |
 |---------------|-------------|
