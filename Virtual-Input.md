@@ -91,6 +91,9 @@ In addition to button presses, both analog stick and trigger inputs are supporte
 
 ### Advanced
 
-The `Simulate Thumbstick Jitter When Centered (prevents desync)` exists to keep gamepad input packets continuously updated even when the thumbsticks are perfectly centered. This is to prevent the input system of some games from experiencing desync when the registered input is a packet behind.
+The `Simulate Thumbstick Jitter When Centered (prevents desync)` setting exists to keep gamepad input packets continuously updated even when the thumbsticks are perfectly centered.
+This works by creating a tiny amount of random jitter in the center of the joystick axes.
+This is to prevent the input system of some games from experiencing desync when the registered input is a packet behind.
+Though this is unlikely to cause issues with many games, it can be turned off per bindings profile as needed.
 
 (this page is WIP)
