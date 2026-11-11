@@ -65,6 +65,8 @@ The default virtual gamepad type can be changed in `VH Settings > General > Inpu
 
 ## Gamepad Inputs
 
+### Digital Buttons
+
 The following table shows the equivalent button input bindings for each virtual gamepad type.
 (Note that D-Pad directions are displayed as cardinal directions to avoid confusion with arrow keys.)
 
@@ -76,8 +78,6 @@ The following table shows the equivalent button input bindings for each virtual 
 | Xbox Y        | Triangle    |
 | LB            | L1          |
 | RB            | R1          |
-| LT            | L2          |
-| RT            | R2          |
 | Back          | Share       |
 | Start         | Options     |
 | LStick        | LStick      |
@@ -89,7 +89,24 @@ The following table shows the equivalent button input bindings for each virtual 
 | Guide         | PS          |
 | Unused (Tpad) | Touchpad    |
 
+### Analog Axes
+
 In addition to button presses, both analog stick and trigger inputs are supported. Each axis is available as a separate binding, with positive and negative axes being separated. These individual axes are multiplied by the value set by the `Analog Modifier (per axis)` slider before setting the binding (note that gamepad axes can never go above 100% activation). Binding analog inputs to digital buttons will result in a full press times the analog modifier.
+
+The following table shows the equivalent input axis bindings for each virtual gamepad type.
+
+| Xbox 360 | DualShock 4 |
+|----------|-------------|
+| LT       | L2          |
+| RT       | R2          |
+| LS X+    | LS X+       |
+| LS X-    | LS X-       |
+| LS Y+    | LS Y+       |
+| LS Y-    | LS Y-       |
+| RS X+    | RS X+       |
+| RS X-    | RS X-       |
+| RS Y+    | RS Y+       |
+| RS Y-    | RS Y-       |
 
 ## Advanced
 
