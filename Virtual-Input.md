@@ -63,6 +63,8 @@ The following table shows each gamepad type with it's level of compatibility.
 Gamepad type can be set per bindings profile, or left as default.
 The default virtual gamepad type can be changed in `VH Settings > General > Input/Output`.
 
+## Gamepad Inputs
+
 The following table shows the equivalent button input bindings for each virtual gamepad type.
 (Note that D-Pad directions are displayed as cardinal directions to avoid confusion with arrow keys.)
 
@@ -89,7 +91,9 @@ The following table shows the equivalent button input bindings for each virtual 
 
 In addition to button presses, both analog stick and trigger inputs are supported. Each axis is available as a separate binding, with positive and negative axes being separated. These individual axes are multiplied by the value set by the `Analog Modifier (per axis)` slider before setting the binding (note that gamepad axes can never go above 100% activation). Binding analog inputs to digital buttons will result in a full press times the analog modifier.
 
-### Advanced
+## Advanced
+
+### Simulate Thumbstick Jitter When Centered (prevents desync)
 
 The `Simulate Thumbstick Jitter When Centered (prevents desync)` setting exists to keep gamepad input packets continuously updated even when the thumbsticks are perfectly centered.
 This works by creating a tiny amount of random jitter in the center of the joystick axes.
