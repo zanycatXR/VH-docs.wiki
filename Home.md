@@ -70,10 +70,10 @@ Side-by-Side 3D content can be be displayed on the handheld screens. Note that V
 
 ## OSC
 
+_Main article: [OSC Reference Guide](https://github.com/zanycatXR/VH-docs/wiki/OSC-Reference-Guide)_
+
 [OpenSoundControl](https://opensoundcontrol.stanford.edu/) (or OSC) is an open communication standard that is supported by some apps (especially social VR apps) that allow different programs to communicate with each other!
 
 VH's OSC features include **avatar parameters** which allow you to animate a compatible prop on your avatar, and **chatbox messages** which tell other users that you are playing a game on VH!
-
-For more detailed documentation on VH's OSC capabilities, see the [OSC Reference Guide](https://github.com/zanycatXR/VH-docs/wiki/OSC-Reference-Guide)!
 
 (wip)
