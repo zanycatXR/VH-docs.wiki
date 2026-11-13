@@ -32,6 +32,8 @@ The core functionality of VH can be broken up into parts:
 
 ### Virtual Input
 
+_Main article: [Virtual Input](https://github.com/zanycatXR/VH-docs/wiki/Virtual-Input)_
+
 <img width="800" height="450" alt="image" src="https://github.com/user-attachments/assets/c1c64d73-0818-43f2-bfa2-fcdbbaac42f4" />
 
 VH can convert VR controller input into input that non-VR games can understand:
