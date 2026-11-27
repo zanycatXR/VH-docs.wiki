@@ -43,6 +43,23 @@ It requires an external livestream program (such as [OBS](https://obsproject.com
 > You must follow the Terms of Service (ToS) and guidelines of both the VR application and whatever livestreaming service you use!
 > The developer of Virtual Handheld is not responsible for damages caused by the use or misuse of third party software or services.
 
+# Is that a custom(izable) avatar?
+
+There are no avatars included with the Virtual Handheld application.
+There are no hand or controller models either.
+In fact, VH has no system for importing or rendering 3D models of it's own.
+The handheld overlays are meant to be composited over the scene/background VR game or app of your choice.
+These games and apps include but are not limited to:
+* [The Lab](https://store.steampowered.com/app/450390/The_Lab/)
+* [Bigscreen Beta](https://store.steampowered.com/app/457550/Bigscreen_Beta/)
+* [VRChat](https://store.steampowered.com/app/438100/VRChat/)
+* [ChilloutVR](https://store.steampowered.com/app/661130/ChilloutVR/)
+
+Any avatar you use will work, but the handheld overlays will still only be visible to you.
+If you would like an avatar prop that other users can see, you will need an avatar with a compatible handheld prop installed on it.
+Please see [this page](https://github.com/zanycatXR/VH-docs/wiki/OSC-Reference-Guide#vrchat-set-up) for information about setting up the handheld prop with your VRChat avatar.
+(Note that this is not necessary for playing games and is for aesthetic purposes only!)
+
 # Do I need to put VH on my avatar?
 
 No, but there is an [avatar prop](https://github.com/zanycatXR/VH-docs/wiki/OSC-Reference-Guide#avatar-props) that you can add that is controlled via [OSC](https://github.com/zanycatXR/VH-docs/wiki/OSC-Reference-Guide) and supports video player duplication (if the world supports it)!
