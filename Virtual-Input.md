@@ -108,6 +108,18 @@ The following table shows the equivalent input axis bindings for each virtual ga
 | RS Y+    | RS Y+       |
 | RS Y-    | RS Y-       |
 
+## Gamepad-Specific Quirks
+
+Gamepads can behave differently depending on the gamepad type and the API used by the game.
+
+| Quirk | Xbox 360 | DualShock 4 |
+|---|---|---|
+| DirectInput (API) | Supported, but [with limitations](https://en.wikipedia.org/wiki/DirectInput#Xbox_360_Controller_support). | Supported, but with a different button order from Xbox controllers. Some games may require manual remapping. |
+| XInput (API) | Supported. | Unsupported without external remapping tools like Steam Input. |
+| D-Pad | Because the XInput API treats each direction as a separate button, it technically supports opposing simultaneous D-Pad inputs. This means holding Left+Right or Up+Down at the same time is considered valid. | API only supports 8 directions. Opposing D-Pad inputs are not valid. |
+| Triggers | Combined trigger axis with DirectInput. Separate trigger axes with XInput. | Each trigger is treated as both a button and an axis by the API. Button input is activated when the trigger axis is activated by any amount greater than zero. |
+| Touchpad | Non-existent. | Only the touchpad button is supported by VH. Finger position on the touchpad is not yet supported. |
+
 ## Advanced
 
 ### Simulate Thumbstick Jitter When Centered (prevents desync)
