@@ -54,7 +54,7 @@ Go to the _SteamVR Status_ window on your desktop. Click the menu button (3 hori
 > Be careful when streaming to not accidentally share anything sensitive that you don't want others seeing!
 
 > [!NOTE]
-> Steaming the VR View window directly on Discord will not stream any audio.
+> Streaming the VR View window directly on Discord will not stream any audio.
 > If you want to stream your VR View with audio, you must share your entire desktop instead.
 > You may want to use an extra monitor to display your VR View for the purpose of streaming.
 
