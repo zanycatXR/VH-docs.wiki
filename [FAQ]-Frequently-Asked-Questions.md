@@ -43,6 +43,21 @@ It requires an external livestream program (such as [OBS](https://obsproject.com
 > You must follow the Terms of Service (ToS) and guidelines of both the VR application and whatever livestreaming service you use!
 > The developer of Virtual Handheld is not responsible for damages caused by the use or misuse of third party software or services.
 
+# How do I capture/record/stream the overlay?
+
+In order to capture your VR overlays with other applications (Discord, OBS, etc.), you must enable the _VR View_ in SteamVR.
+
+Go to the _SteamVR Status_ window on your desktop. Click the menu button (3 horizontal lines) in the top-left corner. From the menu, click "Display VR View". From there a window will appear on your desktop that will display your VR view as it is rendered to your headset. You can capture this window using external software to record, stream and share your Virtual Handheld gameplay!
+
+> [!CAUTION]
+> This will also show your dashboard overlays as well as other 3rd party overlays you have.
+> Be careful when streaming to not accidentally share anything sensitive that you don't want others seeing!
+
+> [!NOTE]
+> Steaming the VR View window directly on Discord will not stream any audio.
+> If you want to stream your VR View with audio, you must share your entire desktop instead.
+> You may want to use an extra monitor to display your VR View for the purpose of streaming.
+
 # Is that a custom(izable) avatar?
 
 There are no avatars included with the Virtual Handheld application.
